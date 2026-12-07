@@ -1,6 +1,6 @@
 # Hi, I'm Nguyen Pham The Hao 👋
 
-**Digital Design & Design Verification Engineer** based in Ho Chi Minh City, Vietnam.  
+**Digital Design & Verification Engineer** based in Ho Chi Minh City, Vietnam.  
 Passionate about RTL design, AMBA protocols, and building robust UVM verification environments.
 
 ---
