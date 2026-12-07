@@ -16,7 +16,7 @@ Passionate about RTL design, AMBA protocols, and building robust UVM verificatio
   * **Role:** Design Verification Trainee — *Advanced Design Verification (VNCHIP Talent Program 2026)*
 
 * **ICTC (IC Design Training Center)**
-  * **Certificate:** Fundamental IC Design | Excellent*
+  * **Certificate:** Fundamental IC Design | Excellent
 
 ---
 
