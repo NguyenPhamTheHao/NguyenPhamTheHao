@@ -16,7 +16,7 @@ Passionate about RTL design, AMBA protocols, and building robust UVM verificatio
   * **Role:** Design Verification Trainee — *Advanced Design Verification (VNCHIP Talent Program 2026)*
 
 * **ICTC (IC Design Training Center)**
-  * **Certificate:** Fundamental IC Design | Excellent
+  * **Certificate:** Fundamental IC Design - *Excellent*
 
 ---
 
@@ -28,12 +28,6 @@ Passionate about RTL design, AMBA protocols, and building robust UVM verificatio
 * **EDA & Simulators:**  
   ![Cadence Xcelium](https://img.shields.io/badge/Cadence%20Xcelium-D81E05?style=flat-square&logoColor=white)
   ![QuestaSim](https://img.shields.io/badge/QuestaSim%20(Mentor%20Graphics)-009999?style=flat-square&logoColor=white)
-* **Protocols & Domains:**  
-  ![AMBA AXI4](https://img.shields.io/badge/AMBA%20AXI4-0A66C2?style=flat-square)
-  ![AMBA AHB](https://img.shields.io/badge/AMBA%20AHB-0A66C2?style=flat-square)
-  ![AMBA APB](https://img.shields.io/badge/AMBA%20APB-0A66C2?style=flat-square)
-  ![DDR2](https://img.shields.io/badge/DDR2%20SDRAM-3B4252?style=flat-square)
-  ![QSPI](https://img.shields.io/badge/QSPI-3B4252?style=flat-square)
 
 ---
 
