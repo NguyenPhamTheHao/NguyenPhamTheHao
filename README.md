@@ -11,9 +11,12 @@ Passionate about RTL design, AMBA protocols, and building robust UVM verificatio
 
 ---
 
-### 💼 Experience
+### 💼 Experience & Certificate
 * **VNCHIP Institute of Semiconductor Research & Development**
   * **Role:** Design Verification Trainee — *Advanced Design Verification (VNCHIP Talent Program 2026)*
+
+* **ICTC (IC Design Training Center)**
+  * **Certificate:** Fundamental IC Design | Excellent*
 
 ---
 
