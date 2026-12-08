@@ -34,9 +34,9 @@ Passionate about RTL design, AMBA protocols, and building robust UVM verificatio
 ### 🔍 Verification Projects
 
 #### ⭐ Main Specialization
-* **DDR2 RAM Controller — UVM Verification**
+* **DDR2 RAM Controller IP — UVM Verification**
   * End-to-end UVM verification environment targeting DDR2 SDRAM controller architecture and protocol compliance.
-* **QSPI Controller (AMBA APB & AXI4 Compliant) — UVM Verification**
+* **QSPI Controller IP (AMBA APB & AXI4 Compliant) — UVM Verification**
   * UVM testbench verifying QSPI controller operations across AMBA APB and AXI4 bus interfaces.
 
 #### 🧱 Foundational Verification
